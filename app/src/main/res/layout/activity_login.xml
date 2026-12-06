@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3E8D0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="25dp">
+
+        <!-- App Logo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🍔"
+            android:textSize="65sp"
+            android:layout_marginTop="45dp"/>
+
+        <!-- App Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CraveGo"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="#253C3D"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Tagline -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Every Craving, One Click Away!"
+            android:textSize="16sp"
+            android:textColor="#536B5D"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Registration Heading -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Your Account"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#253C3D"
+            android:layout_marginTop="45dp"/>
+
+        <!-- Name -->
+        <EditText
+            android:id="@+id/userName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your name"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="25dp"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/userEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your email"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="15dp"/>
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/userPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your password"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="15dp"/>
+
+        <!-- Create Account Button -->
+        <Button
+            android:id="@+id/registerButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Create Account"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:background="@drawable/food_button_bg"
+            android:backgroundTint="@null"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="25dp"/>
+
+        <!-- Login -->
+        <TextView
+            android:id="@+id/loginText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Login"
+            android:textSize="15sp"
+            android:textColor="#253C3D"
+            android:layout_marginTop="25dp"
+            android:padding="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

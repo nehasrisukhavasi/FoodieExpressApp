@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "939566221675",
+    "project_id": "fir-cloudapp-cfcd8",
+    "storage_bucket": "fir-cloudapp-cfcd8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939566221675:android:283536ab62277f9cc7642e",
+        "android_client_info": {
+          "package_name": "com.example.firebasecloudapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwKYW5e7h7TJ_GVD1V88pN7ERPNKDFlhE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939566221675:android:4571e56ecb8e356bc7642e",
+        "android_client_info": {
+          "package_name": "com.example.foodorderingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwKYW5e7h7TJ_GVD1V88pN7ERPNKDFlhE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

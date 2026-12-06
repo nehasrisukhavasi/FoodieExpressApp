@@ -3,7 +3,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFF8F0">
+    android:background="#F3E8D0">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -11,21 +11,37 @@
         android:orientation="vertical"
         android:padding="20dp">
 
+        <!-- Header -->
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Foodie 🍔"
-            android:textSize="30sp"
+            android:text="CraveGo 🌿"
+            android:textSize="32sp"
             android:textStyle="bold"
-            android:textColor="#E65100"/>
+            android:textColor="#253C3D"
+            android:gravity="center"
+            android:padding="12dp"/>
 
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Delicious food, delivered to you!"
+            android:text="Every Craving, One Click Away!"
             android:textSize="16sp"
-            android:textColor="#555555"
-            android:layout_marginTop="8dp"/>
+            android:textColor="#536B5D"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="What would you like to eat today?"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#253C3D"
+            android:padding="12dp"
+            android:gravity="center"/>
+
+        <!-- Cart Summary -->
         <TextView
             android:id="@+id/cartCount"
             android:layout_width="wrap_content"
@@ -33,8 +49,9 @@
             android:text="Cart (0) 🛒"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="#E65100"
+            android:textColor="#253C3D"
             android:layout_marginTop="12dp"/>
+
         <TextView
             android:id="@+id/totalAmount"
             android:layout_width="wrap_content"
@@ -42,9 +59,10 @@
             android:text="Total: ₹0"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="#333333"
+            android:textColor="#253C3D"
             android:layout_marginTop="8dp"/>
 
+        <!-- Search -->
         <EditText
             android:id="@+id/searchFood"
             android:layout_width="match_parent"
@@ -52,74 +70,189 @@
             android:hint="Search your favourite food"
             android:padding="12dp"
             android:layout_marginTop="20dp"
-            android:background="#FFFFFF"/>
+            android:background="#FFFFFF"
+            android:singleLine="true"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Popular Categories"
-            android:textSize="22sp"
+            android:text="Our Food Menu 🍽️"
+            android:textSize="23sp"
             android:textStyle="bold"
-            android:textColor="#222222"
+            android:textColor="#253C3D"
             android:layout_marginTop="25dp"/>
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="🍕 Pizza     🍔 Burger     🍰 Desserts"
-            android:textSize="18sp"
-            android:layout_marginTop="15dp"/>
+        <!-- Margherita Pizza -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/margherita_pizza"
+            android:scaleType="centerCrop"
+            android:contentDescription="Margherita Pizza"
+            android:layout_margin="8dp"/>
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Popular Food Items"
-            android:textSize="22sp"
-            android:textStyle="bold"
-            android:textColor="#222222"
-            android:layout_marginTop="30dp"/>
-
-        <TextView
-            android:layout_width="wrap_content"
+            android:id="@+id/pizzaItem"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="🍕 Margherita Pizza\n₹199"
-            android:textSize="20sp"
-            android:textColor="#333333"
-            android:padding="15dp"
-            android:layout_marginTop="12dp"
-            android:background="#FFFFFF"/>
+            android:textSize="19sp"
+            android:textColor="#253C3D"
+            android:padding="12dp"
+            android:background="@drawable/food_card_bg"/>
 
         <Button
             android:id="@+id/addPizza"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Add Pizza to Cart"
-            android:layout_marginTop="8dp"/>
+            android:text="Add Pizza - ₹199"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Cheese Burger -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/cheese_burger"
+            android:scaleType="centerCrop"
+            android:contentDescription="Cheese Burger"
+            android:layout_margin="8dp"/>
 
         <TextView
-            android:layout_width="wrap_content"
+            android:id="@+id/burgerItem"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="🍔 Cheese Burger\n₹149"
-            android:textSize="20sp"
-            android:textColor="#333333"
-            android:padding="15dp"
-            android:layout_marginTop="20dp"
-            android:background="#FFFFFF"/>
+            android:textSize="19sp"
+            android:textColor="#253C3D"
+            android:padding="12dp"
+            android:background="@drawable/food_card_bg"/>
 
         <Button
             android:id="@+id/addBurger"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Add Burger to Cart"
-            android:layout_marginTop="8dp"/>
+            android:text="Add Burger - ₹149"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Paneer Pizza -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/paneer_pizza"
+            android:scaleType="centerCrop"
+            android:contentDescription="Paneer Pizza"
+            android:layout_margin="8dp"/>
+
+        <TextView
+            android:id="@+id/paneerPizzaItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🧀 Paneer Pizza\n₹249"
+            android:textSize="19sp"
+            android:textColor="#253C3D"
+            android:padding="12dp"
+            android:background="@drawable/food_card_bg"/>
+
+        <Button
+            android:id="@+id/addPaneerPizza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Paneer Pizza - ₹249"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Veg Sandwich -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/veg_sandwich"
+            android:scaleType="centerCrop"
+            android:contentDescription="Veg Sandwich"
+            android:layout_margin="8dp"/>
+
+        <TextView
+            android:id="@+id/sandwichItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🥪 Veg Sandwich\n₹99"
+            android:textSize="19sp"
+            android:textColor="#253C3D"
+            android:padding="12dp"
+            android:background="@drawable/food_card_bg"/>
+
+        <Button
+            android:id="@+id/addSandwich"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Sandwich - ₹99"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <!-- French Fries -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/french_fries"
+            android:scaleType="centerCrop"
+            android:contentDescription="French Fries"
+            android:layout_margin="8dp"/>
+
+        <TextView
+            android:id="@+id/friesItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍟 French Fries\n₹89"
+            android:textSize="19sp"
+            android:textColor="#253C3D"
+            android:padding="12dp"
+            android:background="@drawable/food_card_bg"/>
+
+        <Button
+            android:id="@+id/addFries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Fries - ₹89"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Chocolate Cake -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/chocolate_cake"
+            android:scaleType="centerCrop"
+            android:contentDescription="Chocolate Cake"
+            android:layout_margin="8dp"/>
+
+        <TextView
+            android:id="@+id/cakeItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍰 Chocolate Cake\n₹129"
+            android:textSize="19sp"
+            android:textColor="#253C3D"
+            android:padding="12dp"
+            android:background="@drawable/food_card_bg"/>
+
+        <Button
+            android:id="@+id/addCake"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Cake - ₹129"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Shopping Cart -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Shopping Cart 🛒"
             android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="#E65100"
-            android:layout_marginTop="30dp"/>
+            android:textColor="#253C3D"
+            android:layout_marginTop="25dp"/>
 
         <TextView
             android:id="@+id/cartDetails"
@@ -127,32 +260,85 @@
             android:layout_height="wrap_content"
             android:text="Your cart is empty"
             android:textSize="16sp"
+            android:textColor="#253C3D"
             android:padding="10dp"/>
 
         <Button
             android:id="@+id/viewCart"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="View Cart"/>
+            android:text="View Cart"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
 
+        <!-- Remove Buttons -->
         <Button
             android:id="@+id/removePizza"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Remove Pizza"/>
+            android:text="Remove Pizza"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
 
         <Button
             android:id="@+id/removeBurger"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Remove Burger"/>
+            android:text="Remove Burger"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
 
+        <Button
+            android:id="@+id/removePaneerPizza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remove Paneer Pizza"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/removeSandwich"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remove Sandwich"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/removeFries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remove Fries"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/removeCake"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remove Cake"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Checkout -->
         <Button
             android:id="@+id/checkout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Proceed to Checkout"
-            android:layout_marginTop="15dp"/>
+            android:layout_marginTop="15dp"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Order History -->
+        <Button
+            android:id="@+id/orderHistoryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Order History"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/food_button_bg"
+            android:textColor="#FFFFFF"/>
 
     </LinearLayout>
 </ScrollView>
